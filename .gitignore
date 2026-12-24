@@ -1,0 +1,18 @@
+# Uploaded files
+uploads/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+*.part
+*.tmp
+
+# Virtual environment
+venv/
+.venv/
+
+# Editor files
+.vscode/
+.idea/
